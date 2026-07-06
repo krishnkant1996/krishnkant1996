@@ -1,61 +1,126 @@
-# 👋 Hi, I'm Krishn Kant Tiwari
+# Hi 👋, I'm Krishn Kant Tiwari
 
-**Senior Software Development Engineer | Frontend & Full-Stack**
+### Senior Software Development Engineer | Full Stack (React.js • Node.js • Platform Engineering)
 
-I build high-scale, production-grade web platforms with a strong focus on performance engineering, component architecture, and full-stack delivery. Currently at **REA India (Housing.com)** — a 10M+ MAU PropTech platform — where I lead frontend performance initiatives and own systems end-to-end from architecture to production observability.
+I'm a Senior Software Development Engineer with **7.8+ years** of experience building high-scale web applications, frontend platforms, and developer infrastructure.
+
+Currently at **REA India (Housing.com)**, I work on production systems serving **20M+ monthly active visitors**, focusing on frontend architecture, GraphQL BFFs, platform engineering, CI/CD automation, performance optimization, and cloud infrastructure.
 
 ---
 
-## 🚀 What I've Shipped
+## 🚀 What I Do
 
-**@ REA India — Housing.com (2021 – Present)**
-- ⚡ Improved **LCP by 40%** (5.2s → 3.1s) across property search & listing pages via code splitting, lazy loading, and critical CSS inlining
-- 📉 Reduced production **5xx error rate by 65%** using circuit-breaker patterns, timeout safeguards, and automated PagerDuty + New Relic alerting
-- 🌐 Cut **TTFB by 180ms** on the homepage by optimizing Akamai CDN cache configuration and edge-caching strategies
-- 🧩 Architected a **30+ component shared library** (WCAG 2.1 AA) adopted across 5+ product verticals
-- 🧪 Scaled **Jest + RTL coverage from 38% → 74%**, reducing post-release hotfixes by ~50%
-- 🏆 Recognized with **5 internal engineering honors** — Spirit of Ownership, Technical Ownership, Spirit of Innovation, Excellence in Problem-Solving, Leadership & Team Collaboration
+- Build scalable React.js and Next.js applications
+- Design GraphQL Backend-for-Frontend (BFF) services using Node.js
+- Improve frontend performance and Core Web Vitals
+- Build Design Systems and reusable UI component libraries
+- Modernize CI/CD pipelines and developer platforms
+- Optimize cloud infrastructure and deployment workflows
+- Improve observability, reliability, and incident response
 
-**@ Simform → Pulse Secure / Ivanti (2020 – 2021)**
-- Built enterprise secure-access dashboard UI in React.js + TypeScript for large-scale clients
-- Cut CI/CD deployment cycle from **3 days → 4 hours** via Jenkins + GitHub Actions automation
+---
 
-**@ Knackbout Studio (2018 – 2020)**
-- Engineered real-time gamified learning interfaces with WebSockets — platform served **50,000+ active learners**
-- Delivered full-stack features across React.js, Node.js/Express.js, and PostgreSQL/MySQL
+## 💼 Professional Highlights
+
+### REA India (Housing.com) — Senior Software Development Engineer
+**Nov 2021 – Present**
+
+- Designed and implemented an end-to-end Canary Release platform using Akamai EdgeWorkers and Flexible Composition.
+- Reduced production build time from **2+ hours to ~20 minutes** by modernizing CI/CD pipelines.
+- Reduced infrastructure provisioning from **45–50 minutes to 3–5 minutes** using pre-built deployment images.
+- Built scalable GraphQL Backend-for-Frontend services using Node.js for SSR and frontend applications.
+- Improved GraphQL resilience through caching, timeout handling, fallback mechanisms, and Fast-Fail validation.
+- Contributed to CDN migration initiatives across Akamai and AWS CloudFront.
+- Architected a shared Design System with **30+ reusable React components** adopted across **5+ product verticals**.
+- Increased automated frontend test coverage from **38% to 74%** using Jest and React Testing Library.
+- Led a cross-functional engineering pod, mentoring engineers and driving technical execution.
+- Received **6 Engineering Excellence Awards** for technical ownership, innovation, production reliability, and leadership.
 
 ---
 
 ## 🛠 Tech Stack
 
-| Layer | Technologies |
-|---|---|
-| **Frontend** | React.js, Next.js (SSR/SSG/ISR/RSC), TypeScript, JavaScript (ES6+), HTML5, CSS3, WCAG 2.1 AA |
-| **State & Data** | Redux, Zustand, React Query, GraphQL, REST APIs |
-| **Styling** | Tailwind CSS, CSS Modules, Emotion, Material UI, Bootstrap |
-| **Backend** | Node.js, Express.js, tRPC, Microservices, Event-Driven Architecture |
-| **Databases** | PostgreSQL, MySQL, Redis, MongoDB |
-| **Cloud & DevOps** | AWS (EC2, S3, Lambda, CloudFront, Athena, CloudWatch), Docker, GitHub Actions, Jenkins |
-| **Testing** | Jest, React Testing Library, Playwright, Chromatic, Mocha |
-| **Observability** | New Relic APM, Datadog, ELK Stack, Grafana, PagerDuty, CloudWatch |
-| **Performance** | Core Web Vitals (LCP, INP, CLS), Lighthouse, WebPageTest, CDN strategies, Code Splitting |
-| **Tooling** | Webpack, Vite, Storybook, Turborepo, ESLint, Prettier |
+### Frontend
+
+- React.js
+- Next.js
+- TypeScript
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Redux
+- Zustand
+- React Query
+- Tailwind CSS
+- Material UI
+
+### Backend
+
+- Node.js
+- Express.js
+- GraphQL (Apollo Server)
+- REST APIs
+- WebSockets
+- Backend-for-Frontend (BFF)
+
+### Databases
+
+- PostgreSQL
+- MySQL
+- Redis
+
+### Cloud & DevOps
+
+- AWS (EC2, S3, Lambda, CloudFront)
+- Docker
+- Kubernetes
+- Jenkins
+- GitHub Actions
+- Akamai EdgeWorkers
+
+### Testing
+
+- Jest
+- React Testing Library
+- Playwright
+- Storybook
+- Chromatic
+
+### Monitoring
+
+- New Relic
+- Last9
+- PagerDuty
+- Pingdom
 
 ---
 
-## 📌 Currently Exploring
+## 🌱 Currently Exploring
 
-- **React Server Components (RSC)** and full server-component architecture patterns
-- **AI-augmented development** — integrating LLM APIs into product workflows
-- **Edge Functions** and compute-at-edge strategies for performance
-- **Micro-frontend architecture** with Module Federation and Turborepo
+- React Server Components (RSC)
+- AI-assisted developer tooling
+- Edge computing and Edge Functions
+- Modern micro-frontend architecture
+- Advanced system design patterns
 
 ---
 
-## 🤝 Let's Connect
+## 📫 Connect With Me
 
-- 📧 [krishnkant120@gmail.com](mailto:krishnkant120@gmail.com)
-- 💼 [linkedin.com/in/krishn-kant-tiwari](https://www.linkedin.com/in/krishn-kant-tiwari/)
-- 👨‍💻 [github.com/krishnkant1996](https://github.com/krishnkant1996)
+- 📧 **Email:** krishnkant120@gmail.com
+- 💼 **LinkedIn:** https://linkedin.com/in/krishn-kant-tiwari
+- 💻 **GitHub:** https://github.com/krishnkant1996
 
-Open to **Senior Frontend Engineer**, **Full-Stack Engineer**, and **React-focused** roles at product-led companies.
+---
+
+## 🎯 Open To
+
+- Senior Software Engineer
+- Senior Frontend Engineer
+- Full Stack Engineer
+- Frontend Platform Engineer
+- Platform Engineering
+
+---
+
+> I enjoy solving large-scale engineering problems, improving developer productivity, and building reliable software that performs well in production.
