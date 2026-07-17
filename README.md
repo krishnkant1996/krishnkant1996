@@ -107,7 +107,6 @@ Currently at **REA India (Housing.com)**, I work on production systems serving *
 
 ## 📫 Connect With Me
 
-- 📧 **Email:** krishnkant120@gmail.com
 - 💼 **LinkedIn:** https://linkedin.com/in/krishn-kant-tiwari
 - 💻 **GitHub:** https://github.com/krishnkant1996
 
