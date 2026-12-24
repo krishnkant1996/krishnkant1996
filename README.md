@@ -12,7 +12,9 @@ Currently at **REA India (Housing.com)**, I work on production systems serving *
 
 - Lead and mentor engineers, owning architecture decisions, code reviews, and delivery
 - Build scalable React.js and Next.js applications
+- Develop backend services and REST APIs with Node.js and Express.js, including authentication and role-based access control
 - Design GraphQL Backend-for-Frontend (BFF) services using Node.js
+- Design database schemas and optimize queries across PostgreSQL and MySQL, with Redis caching
 - Build AI agents with Model Context Protocol (MCP) tool integrations
 - Build event-driven services with Kafka and SQS/SNS
 - Improve frontend performance and Core Web Vitals
@@ -34,6 +36,8 @@ Currently at **REA India (Housing.com)**, I work on production systems serving *
 - Built an AI issue planner agent that breaks tickets into scoped engineering tasks.
 - Cut response time on the Property Details Page from **~400ms to ~250ms** and on the Search Results Page from **~450ms to ~320ms**.
 - Built an event router on Kafka and a notification service on SQS/SNS and MongoDB, both on Kubernetes.
+- Owned schema design and query optimization across PostgreSQL and MySQL services, and introduced Redis caching on high-traffic read paths.
+- Moved **12 API endpoint** integrations from legacy services, including Ruby on Rails, to new backend services.
 - Designed and implemented an end-to-end Canary Release platform using Akamai EdgeWorkers and Flexible Composition.
 - Reduced production build time from **2+ hours to ~20 minutes** by modernizing CI/CD pipelines.
 - Reduced infrastructure provisioning from **45–50 minutes to 3–5 minutes** using pre-built deployment images.
