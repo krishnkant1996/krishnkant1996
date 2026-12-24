@@ -2,9 +2,9 @@
 
 ### Lead Software Development Engineer | Full Stack (React.js • Node.js • GraphQL • AWS) | AI Agents & MCP
 
-I'm a Lead Software Development Engineer with **8+ years** of experience building high-scale web applications, backend services, frontend platforms, and developer infrastructure.
+I'm a Lead Software Development Engineer with **8+ years** of experience building high-scale web applications end to end: React.js frontends, Node.js backend services, and AWS cloud infrastructure.
 
-Currently at **REA India (Housing.com)**, I work on production systems serving **20M+ monthly visitors**, leading a team of 4–6 engineers across frontend architecture, GraphQL BFFs, AI agents, platform engineering, performance optimization, and cloud infrastructure.
+Currently at **REA India (Housing.com)**, I work on production systems serving **20M+ monthly visitors**, leading a team of 4–6 engineers across frontend, backend, AWS, CDN/edge, and AI agents.
 
 ---
 
@@ -19,8 +19,9 @@ Currently at **REA India (Housing.com)**, I work on production systems serving *
 - Build event-driven services with Kafka and SQS/SNS
 - Improve frontend performance and Core Web Vitals
 - Build Design Systems and reusable UI component libraries
-- Modernize CI/CD pipelines and developer platforms
-- Optimize cloud infrastructure and deployment workflows
+- Modernize CI/CD pipelines with Jenkins, Groovy, and GitHub Actions
+- Work with AWS services including EC2, S3, Lambda, CloudFront, SQS, and SNS
+- Manage CDN and edge delivery with Akamai Property Manager, EdgeWorkers, and WAF
 - Improve observability, reliability, and incident response
 
 ---
@@ -94,12 +95,13 @@ Currently at **REA India (Housing.com)**, I work on production systems serving *
 
 ### Cloud & DevOps
 
-- AWS (EC2, S3, Lambda, CloudFront)
+- AWS (EC2, S3, Lambda, CloudFront, Athena, SQS, SNS, SES)
 - Docker
 - Kubernetes
 - Jenkins
+- Groovy
 - GitHub Actions
-- Akamai EdgeWorkers
+- Akamai (Property Manager, EdgeWorkers, WAF)
 
 ### Testing
 
@@ -112,6 +114,8 @@ Currently at **REA India (Housing.com)**, I work on production systems serving *
 ### Monitoring
 
 - New Relic
+- Grafana
+- Datadog
 - Last9
 - PagerDuty
 - Pingdom
